@@ -108,12 +108,12 @@ export default function HomePage() {
     return `${Math.floor(diffInMonths / 12)}y`;
   };
 
-  const toggleFollow = (authorId) => {
+/*   const toggleFollow = (authorId) => {
     setFollowing((prev) => ({
       ...prev,
       [authorId]: !prev[authorId],
     }));
-  };
+  }; */
 
   return (
     <div>

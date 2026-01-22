@@ -12,7 +12,7 @@ import {
 import rootReducer from './rootReducer.jsx';
 
 export const store = configureStore({
-  reducer: rootReducer,
+  reducer: rootReducer, 
   middleware: (getDefaultMiddleware) =>
     getDefaultMiddleware({
       serializableCheck: {
